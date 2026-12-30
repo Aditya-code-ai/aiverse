@@ -1,0 +1,1 @@
+"""Campaign Auditor verification suite."""

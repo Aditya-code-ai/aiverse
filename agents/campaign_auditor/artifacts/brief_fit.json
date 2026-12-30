@@ -1,0 +1,13 @@
+{
+  "day": 12,
+  "campaign": "Budget Gaming Headset",
+  "goal": "Launch Awareness",
+  "audience": "Students",
+  "topics": ["Gaming", "Technology Reviews"],
+  "avoid": "Violent or adult content",
+  "query": "Budget gaming headset for students, gaming, technology reviews, headphones, PC gaming audio and console setups",
+  "recent_posts": 10,
+  "keywords": ["gaming","gamer","games","gameplay","esports","game review","walkthrough","xbox","playstation","nintendo","fortnite","minecraft","pubg","headset","headphones","earbuds","earphones","microphone","audio","pc build","setup","unboxing","tech review","technology review","smartphone review","laptop review","gpu","graphics card","keyboard","gaming mouse"],
+  "block": ["gore","gory","beheading","beheaded","dismemberment","graphic violence","bloodbath","explicit violence","porn","pornography","xxx","nsfw","adult content","sex tape","nudes","naked","gambling","betting","casino","slots","sportsbook"],
+  "review": ["violent","violence","blood","bloody","kill","kills","killing","shooting","murder","horror","adult","18+","sexy","poker","bet","betting odds"]
+}

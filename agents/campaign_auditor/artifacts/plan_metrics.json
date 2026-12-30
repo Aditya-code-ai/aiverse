@@ -1,0 +1,32 @@
+{
+  "2019-08-06": {
+    "seed": 112,
+    "eligible": 545,
+    "altered": 109,
+    "caught": 69
+  },
+  "2019-08-13": {
+    "seed": 113,
+    "eligible": 505,
+    "altered": 101,
+    "caught": 64
+  },
+  "2019-08-20": {
+    "seed": 114,
+    "eligible": 511,
+    "altered": 102,
+    "caught": 68
+  },
+  "2019-08-27": {
+    "seed": 115,
+    "eligible": 500,
+    "altered": 100,
+    "caught": 67
+  },
+  "2019-09-03": {
+    "seed": 116,
+    "eligible": 501,
+    "altered": 100,
+    "caught": 63
+  }
+}
