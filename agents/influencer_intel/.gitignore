@@ -1,0 +1,5 @@
+.cache/
+.dep/
+artifacts/*.partial
+artifacts/post.jsonl
+!artifacts/svd.npz

@@ -1,0 +1,48 @@
+{
+  "lightgbm": {
+    "random_state": 42,
+    "n_jobs": 4,
+    "n_estimators": 180,
+    "learning_rate": 0.06,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1
+  },
+  "catboost": {
+    "loss_function": "MAE",
+    "random_seed": 42,
+    "iterations": 300,
+    "depth": 6,
+    "learning_rate": 0.07,
+    "thread_count": 4,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "svd_n": 456262,
+  "post": {
+    "lightgbm_weight": 1.0,
+    "Q_hat": 0.013905631590504064,
+    "baseline_quantiles": [
+      -1.3019498694670935,
+      1.609077464803917
+    ],
+    "train_n": 438654,
+    "tune_n": 45533
+  },
+  "plan": {
+    "lightgbm_weight": 0.252809124523398,
+    "Q_hat": 0.0070719940067884846,
+    "baseline_quantiles": [
+      -1.3019498694670935,
+      1.609077464803917
+    ],
+    "train_n": 438654,
+    "tune_n": 45533
+  },
+  "cold": {
+    "reg_alpha": 5.0,
+    "reg_lambda": 10.0,
+    "max_depth": 3,
+    "objective": "regression_l1"
+  }
+}
